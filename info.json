@@ -1,0 +1,13 @@
+{
+  "commit": {
+    "commit": "793a0aa9c73e065ba4c57d7a12e0e39aac7fd19e",
+    "author": "Insang Song <sigmafelix@hotmail.com>",
+    "time": "2026-12-27T00:09:18Z",
+    "files": 3,
+    "merge": true,
+    "message": "Merge pull request #132 from HenrikBengtsson/cleanup/parallelly\n\nfuture::availableCores() -> parallelly::availableCores()"
+  },
+  "repo": "https://github.com/ropensci/chopin",
+  "pkg": "chopin",
+  "time": "2026-12-27T00:42:47Z"
+}
